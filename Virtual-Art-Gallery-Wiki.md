@@ -1,5 +1,3 @@
-# Virtual Art Gallery Wiki
-
 ## How to use cutom artworks ?
 1. Setup the project
 2. Put your images into the folder images
