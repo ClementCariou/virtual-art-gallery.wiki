@@ -1,11 +1,10 @@
 ## How to use cutom artworks ?
 1. Setup the project
 2. Put your images into the folder images
-3. Modify the file [images/images.json](images/images.json) (automated soon)
-4. Depending on what you want to do
+3. Depending on what you want to do
 a. Run the server ```npm start```, go to the address displayed in the terminal
 b. Build the project ```npm build```, and host the build.html file and the image folder
-5. Append ```?api=local``` to the browser url bar (you can set to default in [api/api.js](api/api.js))
+4. Append ```?api=local``` to the browser url bar (you can set to default in [api/api.js](api/api.js))
 
 ## How to add an API connector ?
 You can add an API by adding a js file in the [api](api) folder and importing it in [api/api.js](api/api.js).
