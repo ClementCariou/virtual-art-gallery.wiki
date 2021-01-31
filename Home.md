@@ -5,7 +5,7 @@
 4. Depending on what you want to do
 a. Run the server ```npm start```, go to the address displayed in the terminal
 b. Build the project ```npm build```, and host the build.html file and the image folder
-5. append ```?api=local``` to the URL (you can set to default in [api/api.js](api/api.js))
+5. Append ```?api=local``` to the browser url bar (you can set to default in [api/api.js](api/api.js))
 
 ## How to add an API connector ?
 You can add an API by adding a js file in the [api](api) folder and importing it in [api/api.js](api/api.js).
