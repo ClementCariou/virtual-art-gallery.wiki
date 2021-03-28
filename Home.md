@@ -4,10 +4,10 @@
 3. Depending on what you want to do :
 * Run the server ```npm start```, go to the address displayed in the terminal
 * Build the project ```npm build```, and **host** the build.html file and the image folder
-4. Append ```?api=local``` to the browser url bar (you can set the default API in [api/api.js](api/api.js))
+4. Append ```?api=local``` to the browser url bar (you can set the default API in [api/api.js](../blob/master/api/api.js))
 
 ## How to add an API connector ?
-You can add an API by adding a js file in the [api](api) folder and importing it in [api/api.js](api/api.js).
+You can add an API by adding a js file in the [api](../tree/master/api) folder and importing it in [api/api.js](../blob/master/api/api.js).
 It should exports a module with two asynchronious functions :
 ```js
 /** Called when a new page of image objects needs to be loaded
