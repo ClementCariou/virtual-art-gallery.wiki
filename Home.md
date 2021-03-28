@@ -1,9 +1,9 @@
-## How to use cutom artworks ?
+## How to use custom artworks ?
 1. Setup the project
 2. Put your images into the folder images
 3. Depending on what you want to do :
 * Run the server ```npm start```, go to the address displayed in the terminal
-* Build the project ```npm build```, and host the build.html file and the image folder
+* Build the project ```npm build```, and **host** the build.html file and the image folder
 4. Append ```?api=local``` to the browser url bar (you can set the default API in [api/api.js](api/api.js))
 
 ## How to add an API connector ?
